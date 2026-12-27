@@ -1,0 +1,6 @@
+{
+  "name": "LifeConnect – One Platform for Everyone",
+  "description": "A unified workspace helping students, job seekers, working professionals, freelancers, and daily wage workers organize opportunities, tasks, schedules, and profiles in one place.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
